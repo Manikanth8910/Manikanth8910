@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="236" viewBox="0 0 850 236" role="img" aria-label="Panuganti Manikanth — Full-Stack, IoT and AI Systems Engineer">
+  <defs>
+    <linearGradient id="accent-line-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" />
+      <stop offset="50%" stop-color="#3fb950" />
+      <stop offset="100%" stop-color="#a371f7" />
+    </linearGradient>
+    <pattern id="grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#21262d" stroke-width="0.7" />
+    </pattern>
+  </defs>
+
+  <!-- Base container -->
+  <rect x="1" y="1" width="848" height="234" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+  <rect x="2" y="42" width="846" height="192" rx="12" fill="url(#grid-dark)" opacity="0.55" />
+
+  <!-- Terminal top bar -->
+  <path d="M 15 1 H 835 A 14 14 0 0 1 849 15 V 41 H 1 V 15 A 14 14 0 0 1 15 1 Z" fill="#161b22" />
+  <line x1="1" y1="41" x2="849" y2="41" stroke="#30363d" stroke-width="1" />
+
+  <!-- Window controls -->
+  <circle cx="24" cy="21" r="5.5" fill="#ff5f56" />
+  <circle cx="42" cy="21" r="5.5" fill="#ffbd2e" />
+  <circle cx="60" cy="21" r="5.5" fill="#27c93f" />
+
+  <text x="82" y="25" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#8b949e">manikanth@manikanth-os:~/github-profile</text>
+
+  <!-- Status badge -->
+  <rect x="614" y="10" width="216" height="22" rx="11" fill="#0f291e" stroke="#238636" stroke-width="1" />
+  <circle cx="628" cy="21" r="3.5" fill="#3fb950" />
+  <text x="639" y="25" font-size="10.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#3fb950">OPEN FOR 2026/2027 ROLES</text>
+
+  <!-- Main prompt & name -->
+  <text x="34" y="76" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#3fb950">❯ <tspan fill="#58a6ff">whoami</tspan> <tspan fill="#8b949e">--role --focus</tspan></text>
+
+  <text x="34" y="116" font-size="32" font-weight="800" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#f0f6fc">Panuganti Manikanth</text>
+
+  <text x="34" y="145" font-size="16" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#58a6ff">Full-Stack, IoT &amp; AI Systems Engineer</text>
+
+  <text x="34" y="169" font-size="13" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#8b949e">Architecting resilient full-stack platforms, low-latency</text>
+  <text x="34" y="186" font-size="13" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#8b949e">IoT telemetry pipelines, and autonomous RAG/LLM systems.</text>
+
+  <!-- Bottom metadata pills -->
+  <rect x="34" y="200" width="154" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <text x="111" y="216" font-size="11" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#c9d1d9">📍 Hyderabad, IN</text>
+
+  <rect x="198" y="200" width="210" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <text x="303" y="216" font-size="11" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#c9d1d9">🎓 B.Tech CSE @ VNR VJIET</text>
+
+  <rect x="418" y="200" width="222" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <text x="529" y="216" font-size="11" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#c9d1d9">🛡️ Security Lead @ VJStartup</text>
+
+  <rect x="650" y="200" width="166" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <text x="733" y="216" font-size="11" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#a371f7">⚡ ex-CTO @ Hubverse</text>
+
+  <!-- Right-side compact telemetry card -->
+  <rect x="614" y="58" width="202" height="114" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <text x="630" y="79" font-size="10.5" font-weight="700" letter-spacing="1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#8b949e">SYSTEM BENCHMARKS</text>
+  <line x1="630" y1="88" x2="800" y2="88" stroke="#21262d" stroke-width="1" />
+
+  <text x="630" y="109" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#8b949e">users_served</text>
+  <text x="800" y="109" font-size="12" font-weight="700" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#3fb950">1,500+</text>
+
+  <text x="630" y="131" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#8b949e">iot_alert_sla</text>
+  <text x="800" y="131" font-size="12" font-weight="700" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#58a6ff">&lt;200ms</text>
+
+  <text x="630" y="153" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#8b949e">prod_uptime</text>
+  <text x="800" y="153" font-size="12" font-weight="700" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#a371f7">99.8%</text>
+
+  <!-- Accent bottom strip -->
+  <rect x="2" y="231" width="846" height="3" rx="1.5" fill="url(#accent-line-dark)" />
+</svg>

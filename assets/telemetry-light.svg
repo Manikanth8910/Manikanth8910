@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="232" viewBox="0 0 850 232" role="img" aria-label="GitHub Telemetry and Language Mix for Manikanth8910">
+  <defs>
+    <clipPath id="lang-bar-clip">
+      <rect x="456" y="68" width="360" height="10" rx="5" />
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="848" height="230" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5" />
+
+  <!-- Vertical divider -->
+  <line x1="425" y1="22" x2="425" y2="196" stroke="#d8dee4" stroke-width="1" />
+
+  <!-- Left header -->
+  <circle cx="38" cy="36" r="4" fill="#1a7f37" />
+  <text x="50" y="40" font-size="11.5" font-weight="700" letter-spacing="1.2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#1f2328">GITHUB TELEMETRY</text>
+  <text x="394" y="40" font-size="11" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#59636e">@Manikanth8910</text>
+  <line x1="34" y1="52" x2="394" y2="52" stroke="#d8dee4" stroke-width="1" />
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="34" y="76" font-size="12.5" fill="#59636e">Public Repositories</text><text x="394" y="76" font-size="13" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#0969da">6</text><text x="34" y="102" font-size="12.5" fill="#59636e">Yearly Contributions</text><text x="394" y="102" font-size="13" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#1a7f37">123</text><text x="34" y="128" font-size="12.5" fill="#59636e">Public Commits (1Y)</text><text x="394" y="128" font-size="13" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#8250df">118</text><text x="34" y="154" font-size="12.5" fill="#59636e">Latest Active Repo</text><text x="394" y="154" font-size="13" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#24292f">stockflow-mvp</text><text x="34" y="180" font-size="12.5" fill="#59636e">Building Since</text><text x="394" y="180" font-size="13" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#24292f">Oct 2024</text>
+  </g>
+
+  <!-- Right header -->
+  <circle cx="460" cy="36" r="4" fill="#0969da" />
+  <text x="472" y="40" font-size="11.5" font-weight="700" letter-spacing="1.2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#1f2328">PUBLIC LANGUAGE MIX</text>
+  <text x="816" y="40" font-size="11" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#59636e">by code bytes</text>
+  <line x1="456" y1="52" x2="816" y2="52" stroke="#d8dee4" stroke-width="1" />
+
+  <!-- Stacked bar -->
+  <rect x="456" y="68" width="360" height="10" rx="5" fill="#eaeef2" />
+  <g clip-path="url(#lang-bar-clip)">
+    <rect x="456.00" y="68" width="257.64" height="10" fill="#3178c6" /><rect x="713.64" y="68" width="84.23" height="10" fill="#f1e05a" /><rect x="797.87" y="68" width="9.60" height="10" fill="#89e051" /><rect x="807.47" y="68" width="2.27" height="10" fill="#3572A5" /><rect x="809.73" y="68" width="1.81" height="10" fill="#663399" /><rect x="811.54" y="68" width="4.46" height="10" fill="#8b949e" />
+  </g>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <circle cx="462" cy="100" r="4.5" fill="#3178c6" /><text x="475" y="104" font-size="12.5" font-weight="600" fill="#24292f">TypeScript</text><rect x="612" y="96" width="140" height="6" rx="3" fill="#eaeef2" /><rect x="612" y="96" width="100.2" height="6" rx="3" fill="#3178c6" /><text x="816" y="104" font-size="12" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#59636e">71.6%</text><circle cx="462" cy="120" r="4.5" fill="#f1e05a" /><text x="475" y="124" font-size="12.5" font-weight="600" fill="#24292f">JavaScript</text><rect x="612" y="116" width="140" height="6" rx="3" fill="#eaeef2" /><rect x="612" y="116" width="32.8" height="6" rx="3" fill="#f1e05a" /><text x="816" y="124" font-size="12" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#59636e">23.4%</text><circle cx="462" cy="140" r="4.5" fill="#89e051" /><text x="475" y="144" font-size="12.5" font-weight="600" fill="#24292f">Shell</text><rect x="612" y="136" width="140" height="6" rx="3" fill="#eaeef2" /><rect x="612" y="136" width="4.0" height="6" rx="3" fill="#89e051" /><text x="816" y="144" font-size="12" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#59636e">2.7%</text><circle cx="462" cy="160" r="4.5" fill="#3572A5" /><text x="475" y="164" font-size="12.5" font-weight="600" fill="#24292f">Python</text><rect x="612" y="156" width="140" height="6" rx="3" fill="#eaeef2" /><rect x="612" y="156" width="4.0" height="6" rx="3" fill="#3572A5" /><text x="816" y="164" font-size="12" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#59636e">0.6%</text><circle cx="462" cy="180" r="4.5" fill="#663399" /><text x="475" y="184" font-size="12.5" font-weight="600" fill="#24292f">CSS</text><rect x="612" y="176" width="140" height="6" rx="3" fill="#eaeef2" /><rect x="612" y="176" width="4.0" height="6" rx="3" fill="#663399" /><text x="816" y="184" font-size="12" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#59636e">0.5%</text>
+  </g>
+
+  <!-- Footer -->
+  <line x1="34" y1="204" x2="816" y2="204" stroke="#d8dee4" stroke-width="1" />
+  <text x="34" y="220" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#59636e">source: github.com/Manikanth8910 (public owned non-fork repositories)</text>
+  <text x="816" y="220" font-size="10.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#59636e">synced 2026-11-26 20:25 UTC</text>
+</svg>
